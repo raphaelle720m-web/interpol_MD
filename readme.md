@@ -1,0 +1,1 @@
+Title: Interpol MD. Description: A WhatsApp bot project built with Baileys. Features: WhatsApp QR code pairing, WhatsApp pair code, AI chat, group management, downloader tools, sticker tools, dashboard, bot status, auto moderation. Project status: under development. ".
